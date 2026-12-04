@@ -18,7 +18,7 @@ x-app: &app
 
 services:
   postgres:
-    image: postgres:17-alpine
+    image: postgres:19-alpine
     environment:
       POSTGRES_USER: ltp
       POSTGRES_PASSWORD: ltp  # local only; deployed environments read it from Key Vault / Secrets Manager
