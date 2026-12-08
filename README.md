@@ -1,6 +1,8 @@
 # lead-to-proposal
 
-[![CI](https://github.com/Idris-Michael/lead-to-proposal/actions/workflows/ci.yml/badge.svg)](https://github.com/Idris-Michael/lead-to-proposal/actions/workflows/ci.yml)
+[![CI](https://github.com/Idris-Michael/lead-to-proposal/actions/workflows/ci.yml/badge.svg)](https://github.com/Idris-Michael/lead-to-proposal/actions/workflows/ci.yml) ![Ecosystem: Enterprise (Bedrock / Azure / Copilot)](https://img.shields.io/badge/ecosystem-Enterprise%20%28Bedrock%20%2F%20Azure%20%2F%20Copilot%29-232F3E)
+
+> **Sandbox mode:** Yes. `docker compose` runs an offline model and a mock HubSpot; the Terraform is validated, not deployed.
 
 Website enquiry → Claude qualifies it → HubSpot contact, deal and note → proposal draft → a person
 approves it. Built twice, as a Python service and as an n8n workflow generated from the same
